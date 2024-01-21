@@ -28,9 +28,9 @@ The default arguments used in the script are as follows:
 ### Caveats
 
 ### Additional Functions
-`--no_start`
-`--no_copy`
-`--ignore_infocards`
-`--lua_to_thorn`
-`--ini_to_bini`
-`--no_crc`
+* `--no_start`
+* `--no_copy`
+* `--ignore_infocards`
+* `--lua_to_thorn`
+* `--ini_to_bini`
+* `--no_crc`
