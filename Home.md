@@ -27,12 +27,45 @@ The default arguments used in the script are as follows:
 
 ### Caveats
 
-The 
+There's a few things to be aware of when you use the script:
+
+* Using `--csv_to_ini` will overwrite **any** changes in those files. Treat the master sheet like it's the word of god and make sure any changes you make go into there. When you're finished making bulk or generative changes with the sheet, commit them to the repository.
+* If you want to make quick, on the fly changes without overwriting stuff, remove the `--csv_to_ini` flag. At the end of your tweaking session, just make sure you update the spreadsheet accordingly before running with the `--csv_to_ini` flag again and overwriting any changes.
+* **GIT DOES NOT TRACK UTF FILES**. If you want to commit any changes to a cmp, 3db or ale file, you will need to run the script with `--ignore_utf` removed and upload the XML files the script creates.
 
 ### Additional Functions
+
 * `--no_start`: If the script is launched with this argument, it won't launch the game when it finishes everything else.
 * `--no_copy`: If the script is launch with this argument, it won't copy the client files over to your Freelancer install.
 * `--ignore_infocards`: If the script is launched with this argument, it won't attempt to generate an infocard dll from `infocard_imports.frc`.
 * `--lua_to_thorn`: If the script is launched with this argument, it will convert any lua files to compiled thn ones. **We don't use this for BMOD.**
 * `--ini_to_bini`: If the script is launched with this argument, it will convert any ini files to compiled bini ones. **We don't use this for BMOD.**
 * `--no_crc`: If the script is launched with this argument, it won't attempt to generate a hashmap on launch.
+
+### Generated Files
+`--csv_to_ini` generates the following files:
+
+* `./mod-assets/DATA/BMOD/EQUIPMENT/bmod_equip_blaster.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/bmod_good_blaster.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/bmod_equip_fleet_blaster.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/bmod_good_fleet_blaster.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/bmod_equip_aux.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/bmod_good_aux.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/bmod_equip_shield.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/bmod_good_shield.ini`
+* `./mod-assets/DATA/SHIPS/shiparch.ini`
+* `./mod-assets/DATA/BMOD/SHIPS/bmod_ship_good.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/FIXED/bmod_equip_engine.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/FIXED/bmod_good_engine.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/FIXED/bmod_equip_powerplant.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/FIXED/bmod_good_powerplant.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/FIXED/bmod_equip_tractor.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/FIXED/bmod_good_tractor.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/FIXED/bmod_equip_scanner.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/FIXED/bmod_good_scanner.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/bmod_equip_solar.ini`
+* `./mod-assets/DATA/MISSIONS/npcships.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/bmod_equip_npc_only.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/bmod_good_npc_only.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/bmod_good_commodities.ini`
+* `./mod-assets/DATA/BMOD/EQUIPMENT/bmod_equip_commodities.ini`
