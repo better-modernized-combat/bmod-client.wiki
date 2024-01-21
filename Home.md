@@ -27,6 +27,8 @@ The default arguments used in the script are as follows:
 
 ### Caveats
 
+The 
+
 ### Additional Functions
 * `--no_start`: If the script is launched with this argument, it won't launch the game when it finishes everything else.
 * `--no_copy`: If the script is launch with this argument, it won't copy the client files over to your Freelancer install.
