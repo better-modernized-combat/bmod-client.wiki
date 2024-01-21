@@ -12,11 +12,11 @@ The script also does a number of additional things, many of which we're not usin
 
 ### Using Script Functions
 
-This script assumes you've already got the script running using the instructions [in the readme](https://github.com/better-modernized-combat/bmod-client/blob/main/README.md). We are currently in the process of updating these for Miniconda with a YAML file, as installing Python straight onto your system without virtual environments is a bad idea.
+This guide assumes you've already got the script running using the instructions [in the readme](https://github.com/better-modernized-combat/bmod-client/blob/main/README.md). We are currently in the process of updating these for Miniconda with a YAML file, as installing Python straight onto your system without virtual environments is a bad idea.
 
 The script is controlled primarily by the `args` field of the `launch.json` script, which can be found in the `.vscode` folder. It's possible to ignore adjustments made to these files and thus avoid risking committing them to the repository by running the following command from the root directory of the repository: `git update-index --skip-worktree .\.vscode\`
 
-Arguments are listed in with a double dash prefix in quotes in a comma separated list. A default `launch.json` is provided as an example.
+Arguments are listed in with a double dash prefix in quotes in a comma separated list. A default `launch.json` is provided as an example. To change the args, just adjust the list of them to your liking, save the file, and run the script.
 
 The default arguments used in the script are as follows:
 
@@ -28,9 +28,9 @@ The default arguments used in the script are as follows:
 ### Caveats
 
 ### Additional Functions
-* `--no_start`
-* `--no_copy`
-* `--ignore_infocards`
-* `--lua_to_thorn`
-* `--ini_to_bini`
-* `--no_crc`
+* `--no_start`: If the script is launched with this argument, it won't launch the game when it finishes everything else.
+* `--no_copy`: If the script is launch with this argument, it won't copy the client files over to your Freelancer install.
+* `--ignore_infocards`: If the script is launched with this argument, it won't attempt to generate an infocard dll from `infocard_imports.frc`.
+* `--lua_to_thorn`: If the script is launched with this argument, it will convert any lua files to compiled thn ones. **We don't use this for BMOD.**
+* `--ini_to_bini`: If the script is launched with this argument, it will convert any ini files to compiled bini ones. **We don't use this for BMOD.**
+* `--no_crc`: If the script is launched with this argument, it won't attempt to generate a hashmap on launch.
