@@ -50,7 +50,7 @@ effect_type = EFT_EQUIP_ATTACHED_INSANELY_LARGE
 vis_effect = bm_my_effect
 ```
 
-You're more or less done! Play with the attributes of the emitters and appearances and see what you can make. It's possible to chain different node types together and make interesting effects with this flexible system.
+You're more or less done! Play with the attributes of the emitters and appearances and see what you can make. It's possible to chain different node types together and make interesting effects with this flexible system. Mostly what you'll be doing is using a time key to change specific attributes of appearances and emitters over time, it's fairly straightforward!
 
 #### Caveats
 
@@ -84,23 +84,22 @@ I'm just going to cover fields for the sphere emitter and basic appearance here,
 
 #### Basic Appearance
 
-* Transform
-* Life Span
-* Alpha
-* Blend Mode
-* Rotation
-* Size
-* Texture Frame
-* Texture Name
+* Transform - Everything under this category relates to the positional offset of the particle as it's emitted.
+* Life Span - This value does not work on appearance! Use 'Initial Life Span' on the emitter to set particle life span instead.
+* Alpha - This affects the transparency of the particle.
+* Rotation - This affects the rotation of the particle. This might not have an effect for certain appearance types.
+* Size - This affects the visible size of the particle.
+* Texture Frame - This is used when particle appearances have an animation and governs the speed at which it plays.
+* Texture Name - This governs the basic texture used for the particle.
 
 #### Sphere Emitter
 
-* Transform
-* Life Span
-* Emit Count
-* Frequency
-* Initial Life Span
-* Pressure
+* Transform - Everything under this category relates to the positional offset of the emitter.
+* Life Span - The life span of the **emitter itself**.
+* Emit Count - This is unused
+* Frequency - The amount of particles emitted in a given frame. Higher number means more particles
+* Initial Life Span - The life span of any particles produced by this emitter
+* Pressure - The pressure at which particles are emitted. Higher numbers means higher velocity.
 * Max Radius
 * Min Radius
 
