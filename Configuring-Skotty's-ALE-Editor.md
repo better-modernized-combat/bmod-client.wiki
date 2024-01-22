@@ -103,3 +103,7 @@ I'm just going to cover fields for the sphere emitter and basic appearance here,
 * Pressure
 * Max Radius
 * Min Radius
+
+### Valid Default Texture List
+
+This list assumes you're loading all the textures in `bmod-client\mod-assets\DATA\FX`:
