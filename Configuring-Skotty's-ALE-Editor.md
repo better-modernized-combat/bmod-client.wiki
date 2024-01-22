@@ -79,7 +79,27 @@ Below are listed basic descriptions for the different node types that can be use
 * **Dust Field** - Unclear on how this behaves, but it's used for the in-space dust effects
 * **Sphere** - Emits particles in a sphere, by default, from a single point.
 
-#### Node and Emitter Fields
-I'm just going to cover fields for the sphere emitter and basic appearance here, but there are variations for other emitter and appearance types. Many of these are shared between types:
+### Node and Emitter Fields
+I'm just going to cover fields for the sphere emitter and basic appearance here, but there are variations for other emitter and appearance types. Many of these are shared between types. Some fields have been omitted here as I'm not confident how they work:
 
-#### Caveats
+#### Basic Appearance
+
+* Transform
+* Life Span
+* Alpha
+* Blend Mode
+* Rotation
+* Size
+* Texture Frame
+* Texture Name
+
+#### Sphere Emitter
+
+* Transform
+* Life Span
+* Emit Count
+* Frequency
+* Initial Life Span
+* Pressure
+* Max Radius
+* Min Radius
