@@ -57,7 +57,7 @@ You're more or less done! Play with the attributes of the emitters and appearanc
 * When committing effects to the repository, remember to run the script at least once with `--ignore_utf` removed so the XML can be generated and uploaded.
 * Be mindful of particle limits with really big effects. If we go over the limit, the game will cull particles early which looks weird and may cause performance issues.
 * You can have multiple effects in a file. Good examples of this are vanilla guns. This is something we generally like to do.
-* The editor isn't a finished product and has some bugs you might run into. If you have trouble, Skotty has a thread for the editor [here](https://the-starport.com/forums/topic/6094/ale-editor-alpha-4-2-release?_=1705908335222) toy can request support on.
+* The editor isn't a finished product and has some bugs you might run into. If you have trouble, Skotty has a thread for the editor [here](https://the-starport.com/forums/topic/6094/ale-editor-alpha-4-2-release?_=1705908335222) you can request support on.
 
 ### Emitter and Appearance Types
 
