@@ -27,6 +27,37 @@ Please note that appearances must be 'attached' to emitters and cannot exist on 
 
 ![image](https://github.com/better-modernized-combat/bmod-client/assets/12358715/739dae2d-d08f-4433-b3eb-f7c1dd6fb10f)
 
+* Finally, to make this effect actually work, we'll need to move the nodes around a bit in the 'Transforms' window in the bottom left of the screen. This determines how emitters and particles behave relative to their parent. Emitters almost always need to be attached to root, so drag our emitter onto root. We'll leave the appearance disconnected for now, meaning the effect will leave behind a trail of these particles as it moves.
+
+![image](https://github.com/better-modernized-combat/bmod-client/assets/12358715/b5d4bc90-5708-4c39-a81b-c11c0d75f751)
+
+* To get this effect into the game, we'll need to give the nodes and our effect unique names. If you have nodes with duplicate names, even across files, this will cause problems. I typically name nodes with a .emt suffix for emitters and a .app suffix for appearances. You shouldn't use spaces in the names. To generate the INI for this, you can simply right click on your effect in the top box and select 'VisEffect' to clipboard. It should generate something like this to paste into the effects INI:
+
+```ini
+[VisEffect]
+nickname = bm_my_effect
+alchemy = BMOD\FX\ENVIRONMENTAL\bm_test_effect.ale
+effect_crc = 4220499241
+textures = FX\sarma.txm
+```
+
+Paste this into the relevant effects file, and add an entry beneath it to link the VisEffect to an effect you can call ingame. Here you would call the `bm_fx_my_effect` entry to make it display somewhere. The `effect_type` impacts the render distance and maximum allowed lifetime of the effect. Here we've just picked the biggest one, which is normally fine to do:
+
+```ini
+[Effect]
+nickname = bm_fx_my_effect
+effect_type = EFT_EQUIP_ATTACHED_INSANELY_LARGE
+vis_effect = bm_my_effect
+```
+
+You're more or less done! Play with the attributes of the emitters and appearances and see what you can make. It's possible to chain different node types together and make interesting effects with this flexible system.
+
+#### Caveats
+
+* When committing effects to the repository, remember to run the script at least once with `--ignore_utf` removed so the XML can be generated and uploaded.
+* Be mindful of particle limits with really big effects. If we go over the limit, the game will cull particles early which looks weird and may cause performance issues.
+* You can have multiple effects in a file. Good examples of this are vanilla guns. This is something we generally like to do.
+* The editor isn't a finished product and has some bugs you might run into. If you have trouble, Skotty has a thread for the editor [here](https://the-starport.com/forums/topic/6094/ale-editor-alpha-4-2-release?_=1705908335222) toy can request support on.
 
 #### Emitter and Appearance Types
 
