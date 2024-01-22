@@ -15,4 +15,22 @@ Please note that appearances must be 'attached' to emitters and cannot exist on 
 
 ### Basic Use
 
-### Unused Fields
+* If you've followed the above guide, you'll notice that the newly created effect won't do anything at all when you hit preview. This is because the default lifetime of the emitter (The thing that emits appearances) is set to zero. Let's fix that. Double click on 'New Sphere Emitter', find the 'Life Span' field and set this to 5. If you hit play now, you should be able to see that our effect now emits particles for 5 seconds:
+
+![image](https://github.com/better-modernized-combat/bmod-client/assets/12358715/d2ef7ef2-fdc1-4767-a2fa-5ffdc8292da1)
+
+* Next, we'll want to get rid of these odd-looking squares. Double click on 'New Basic Appearance' until you find 'Texture Name' and enter `small-flare`. This texture is one we loaded earlier when we initialized the program. A full list of default texture names can be found further down in this guide. Refreshing the effect preview should now show that our effect is using a soft flare texture instead of the harsh square.
+
+![image](https://github.com/better-modernized-combat/bmod-client/assets/12358715/9ee40ebc-4142-4f0f-83b3-e6a6a18a621f)
+
+* You'll notice that the particles are just popping out of existence when they hit the end of their lifetime. Let's fix that before letting you loose: Scroll up in your 'New Basic Appearance', find the 'Alpha' field. We're going to add a time-based key here: Hit the little menu to the right of where it says `1.0` under alpha and hit 'Clone'. Set the second key to have 'Time' as `1.0` and 'Value' as `0.0`. This will tell the effect to fade the Alpha of each particle to 0 by the time it reaches 100% of the lifespan, meaning it fades out before vanishing.
+
+![image](https://github.com/better-modernized-combat/bmod-client/assets/12358715/739dae2d-d08f-4433-b3eb-f7c1dd6fb10f)
+
+
+#### Emitter and Appearance Types
+
+#### Fields
+I'm just going to cover fields for the sphere emitter and basic appearance here, but there are variations for other emitter and appearance types. Many of these are shared between types:
+
+#### Caveats
