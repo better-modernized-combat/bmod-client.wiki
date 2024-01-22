@@ -94,14 +94,14 @@ I'm just going to cover fields for the sphere emitter and basic appearance here,
 
 #### Sphere Emitter
 
-* Transform - Everything under this category relates to the positional offset of the emitter.
-* Life Span - The life span of the **emitter itself**.
-* Emit Count - This is unused
-* Frequency - The amount of particles emitted in a given frame. Higher number means more particles
-* Initial Life Span - The life span of any particles produced by this emitter
-* Pressure - The pressure at which particles are emitted. Higher numbers means higher velocity.
-* Max Radius
-* Min Radius
+* **Transform** - Everything under this category relates to the positional offset of the emitter.
+* **Life Span** - The life span of the **emitter itself**.
+* **Emit Count** - This is unused
+* **Frequency** - The amount of particles emitted in a given frame. Higher number means more particles
+* **Initial Life Span** - The life span of any particles produced by this emitter
+* **Pressure** - The pressure at which particles are emitted. Higher numbers means higher velocity.
+* **Max Radius** - The maximum radius at which particles can be created. This can be used in conjunction with min radius to create a sphere.
+* **Min Radius** - The minimum radius at which particles can be created. This can be used in conjunction with max radius to create a sphere.
 
 ### Valid Default Texture List
 
