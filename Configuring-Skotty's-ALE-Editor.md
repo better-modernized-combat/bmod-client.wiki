@@ -59,9 +59,27 @@ You're more or less done! Play with the attributes of the emitters and appearanc
 * You can have multiple effects in a file. Good examples of this are vanilla guns. This is something we generally like to do.
 * The editor isn't a finished product and has some bugs you might run into. If you have trouble, Skotty has a thread for the editor [here](https://the-starport.com/forums/topic/6094/ale-editor-alpha-4-2-release?_=1705908335222) toy can request support on.
 
-#### Emitter and Appearance Types
+### Emitter and Appearance Types
 
-#### Fields
+Below are listed basic descriptions for the different node types that can be used. I'm not covering fields or the miscellaneous nodes, but feel free to experiment.
+
+#### Appearances
+* **Basic** - A basic sprite appearance. This behaves more or less as expected and will look the same regardless of the viewing angle.
+* **Beam** - A beam appearance, particles of this type will link together to form a line as they are emitted can can be used to make tails or trails.
+* **Dust** - We generally don't use this, but this is used for dust 'fields' such as the visuals you see in asteroid fields and nebulae.
+* **Mesh** - This is a cut feature, using this appearance will crash the game.
+* **Oriented** - This particle will force-orient itself to the user, presenting the same face no matter the perspective.
+* **Particle** - This particle is made up of other particles and can be used to create multi-staged effects like the Flak explosion.
+* **Perp** - This particle can be set to a specific orientation. We have used this to create rings and spheres in BMOD before.
+* **Rectangular** - Very similar to the basic appearance, except the particle shape can be stretched and manipulated.
+
+#### Emitters
+* **Cone** - Emits particles in a cone
+* **Cube** - Creates and emits particles in a cube space
+* **Dust Field** - Unclear on how this behaves, but it's used for the in-space dust effects
+* **Sphere** - Emits particles in a sphere, by default, from a single point.
+
+#### Node and Emitter Fields
 I'm just going to cover fields for the sphere emitter and basic appearance here, but there are variations for other emitter and appearance types. Many of these are shared between types:
 
 #### Caveats
